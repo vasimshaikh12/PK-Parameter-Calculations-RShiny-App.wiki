@@ -1,7 +1,9 @@
-Welcome to the PK-Parameter-Calculations-RShiny-App Wiki!
+# Welcome to the PK-Parameter-Calculations-RShiny-App Wiki!
 Thank you for visiting the PK Parameter Calculations RShiny App wiki. This repository provides a comprehensive solution for analyzing and visualizing pharmacokinetic (PK) parameters using R and Shiny, offering an intuitive interface for data exploration and insights.
 
-About the App
+**About the App**
+***
+
 The PK-Parameter-Calculations-RShiny-App is designed to:
 
 Calculate key PK parameters such as Cmax, Tmax, AUCt, AUCinf, kel, and t1/2
@@ -15,17 +17,16 @@ Key Features
 ⚡ Fast and Efficient: Built with R and Shiny for real-time analysis
 Getting Started
 Clone the repository:
-bash
-Copy code
-git clone https://github.com/yourusername/PK-Parameter-Calculations-RShiny-App.git
+
+git clone https://github.com/vasimshaikhh12/PK-Parameter-Calculations-RShiny-App.git
+
 Install required R packages:
-r
-Copy code
+
 install.packages(c("shiny", "tidyverse", "ggplot2", "dplyr"))
 Run the Shiny app:
-r
-Copy code
+
 shiny::runApp("app.R")
+
 Contributing
 We welcome contributions! Feel free to raise issues, suggest improvements, or submit pull requests.
 
